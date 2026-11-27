@@ -61,7 +61,7 @@ streamlit run app.py
 **Samartha**  
 B.Tech student 
 🎓 AI/ML • Data Science •  NLP • Google Cloud 
-🔗 [LinkedIn](https://www.linkedin.com/in/samartha-b0154a293) | [GitHub](https://github.com/Samartha21BRS1698)
+🔗 [LinkedIn](https://www.linkedin.com/in/samartha-b0154a293) | [GitHub](https://github.com/Samartha003)
 
 📝 License
  MIT License © 2025 Samartha
